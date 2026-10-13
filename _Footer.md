@@ -1,3 +1,6 @@
-apunts de Entorns de desenvolupament
+Apunts de Entorns de desenvolupament
 
-desarollar de la web a partir 
+Desarrollar de la web a partir 
+
+Metodologías para comentar un post 💯 
+Hay que: (backloud spreen) todo aquello que tiene que cumplirse.
